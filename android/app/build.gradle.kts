@@ -63,4 +63,4 @@ android {
 
 flutter {
     source = "../.."
-}
+} 
